@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Латте с рисунком на пенке">
+<rect width="600" height="600" fill="#d8c3a5"/>
+<circle cx="300" cy="300" r="230" fill="#fbf8f3"/>
+<circle cx="300" cy="300" r="180" fill="#8b5a33"/>
+<path d="M300 200c30 30 70 40 70 80 0 30-30 50-70 50s-70-20-70-50c0-40 40-50 70-80z" fill="#f4ece2"/>
+</svg>
