@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Бронирование — кофейня «Капибара»</title>
+  <meta name="description" content="Форма обратной связи и бронирования столика.">
+  <meta name="theme-color" content="#1a40e7">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="layout">
+  <header class="site-header layout__header" id="top">
+    <a class="skip-link" href="#main-content">Перейти к основному содержанию</a>
+    <p class="site-header__title">Кофейня «Капибара»</p>
+    <nav class="menu" aria-label="Основная навигация">
+      <ul class="menu__list">
+          <li class="menu__item"><a class="menu__link" href="index.html">О кофейне</a></li>
+          <li class="menu__item"><a class="menu__link" href="menu.html">Меню и вопросы</a></li>
+          <li class="menu__item"><a class="menu__link menu__link--current" href="contact.html" aria-current="page">Бронирование</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="page layout__main" id="main-content">
+    <section class="section" aria-labelledby="feedback-title">
+      <h1 id="feedback-title">Обратная связь</h1>
+      <form class="form" action="#" method="get">
+        <p class="form__row form__row--field">
+          <label class="form__label" for="user-name">Ваше имя (обязательно):</label>
+          <input class="form__input" type="text" id="user-name" name="username" autocomplete="name" required>
+        </p>
+        <p class="form__row form__row--field">
+          <label class="form__label" for="user-email">Ваш Email (обязательно):</label>
+          <input class="form__input" type="email" id="user-email" name="usermail" autocomplete="email" required>
+        </p>
+        <p class="form__row form__row--field">
+          <label class="form__label" for="user-phone">Ваш телефон:</label>
+          <input class="form__input" type="tel" id="user-phone" placeholder="+7 9991234567" name="userphone" autocomplete="tel" pattern="\+7 [0-9]{10}" title="Формат: +7, пробел и 10 цифр (например, +7 9999999999)">
+        </p>
+        <p class="form__row form__row--field">
+          <label class="form__label" for="user-date">Дата визита:</label>
+          <input class="form__input" type="date" id="user-date" name="userdate" min="2024-01-01">
+        </p>
+        <p class="form__row form__row--field">
+          <label class="form__label" for="user-topic">Тема обращения:</label>
+          <select class="form__input" id="user-topic" name="usertopic">
+            <option value="booking">Бронирование столика</option>
+            <option value="feedback">Отзыв о кофейне</option>
+            <option value="other">Другой вопрос</option>
+          </select>
+        </p>
+        <p class="form__row form__row--field">
+          <label class="form__label" for="user-drink">Любимый напиток:</label>
+          <input class="form__input" list="drinks" id="user-drink" name="userdrink">
+          <datalist id="drinks">
+            <option value="Капучино">
+            <option value="Латте">
+            <option value="Эспрессо">
+          </datalist>
+        </p>
+        <p class="form__row form__row--field">
+          <label class="form__label" for="user-message">Ваш вопрос или отзыв (до 500 символов):</label>
+          <textarea class="form__input" id="user-message" name="usermessage" maxlength="500" rows="4"></textarea>
+        </p>
+        <fieldset class="form__fieldset">
+          <legend class="form__legend">Удобный способ связи</legend>
+          <label class="form__check">
+            <input class="form__control form__control--radio" type="radio" name="contact-method" value="phone" checked>
+            Звонок по телефону
+          </label>
+          <label class="form__check">
+            <input class="form__control form__control--radio" type="radio" name="contact-method" value="email">
+            Ответ по электронной почте
+          </label>
+        </fieldset>
+        <label class="form__check">
+          <input class="form__control" type="checkbox" name="consent" required>
+          Я согласен(на) на обработку персональных данных
+        </label>
+        <label class="form__check">
+          <input class="form__control form__control--switch" type="checkbox" role="switch" name="newsletter" checked>
+          Получать новости кофейни
+        </label>
+        <div class="form__buttons">
+          <button class="button" type="submit">Отправить сообщение</button>
+          <button class="button button--ghost" type="reset" aria-disabled="true">Очистить форму</button>
+        </div>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer layout__footer">
+    <p><a class="site-footer__link" href="mailto:capybara@example.ru">capybara@example.ru</a></p>
+    <p>© 2026 Кофейня «Капибара»</p>
+  </footer>
+  <a class="to-top" href="#top">Наверх</a>
+</body>
+</html>
