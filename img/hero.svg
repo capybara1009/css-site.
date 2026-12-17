@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Чашка кофе на столе">
+<rect width="800" height="600" fill="#e9d8c2"/>
+<rect y="430" width="800" height="170" fill="#c79a6b"/>
+<ellipse cx="400" cy="470" rx="250" ry="40" fill="#a97b4f"/>
+<ellipse cx="400" cy="440" rx="200" ry="32" fill="#fbf8f3"/>
+<path d="M270 250h260v110a130 110 0 0 1-260 0z" fill="#fbf8f3"/>
+<path d="M530 280h40a50 50 0 0 1 0 100h-50" fill="none" stroke="#fbf8f3" stroke-width="26"/>
+<ellipse cx="400" cy="250" rx="130" ry="30" fill="#5a3418"/>
+<ellipse cx="400" cy="250" rx="108" ry="20" fill="#7b4a26"/>
+<path d="M360 140c-30-40 30-60 0-100M420 150c-30-40 30-60 0-100" fill="none" stroke="#8b3a0f" stroke-opacity=".35" stroke-width="12" stroke-linecap="round"/>
+</svg>
