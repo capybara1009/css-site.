@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Меню — кофейня «Капибара»</title>
+  <meta name="description" content="Цены на напитки, популярные позиции и частые вопросы кофейни.">
+  <meta name="theme-color" content="#1a40e7">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="layout">
+  <header class="site-header layout__header" id="top">
+    <a class="skip-link" href="#main-content">Перейти к основному содержанию</a>
+    <p class="site-header__title">Кофейня «Капибара»</p>
+    <nav class="menu" aria-label="Основная навигация">
+      <ul class="menu__list">
+          <li class="menu__item"><a class="menu__link" href="index.html">О кофейне</a></li>
+          <li class="menu__item"><a class="menu__link menu__link--current" href="menu.html" aria-current="page">Меню и вопросы</a></li>
+          <li class="menu__item"><a class="menu__link" href="contact.html">Бронирование</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="page layout__main" id="main-content">
+    <section class="section" aria-labelledby="menu-title">
+      <h1 id="menu-title">Наше меню</h1>
+      <p>В ассортименте представлены различные сорта кофе, чай и свежая выпечка. Наш шеф-повар любит повторять: <q>Свежая выпечка — залог хорошего утра</q>.</p>
+      <table class="table">
+        <caption class="table__caption">Цены на популярные напитки</caption>
+        <thead>
+          <tr>
+            <th class="table__head table__cell" scope="col">Напиток</th>
+            <th class="table__head table__cell" scope="col">Объём</th>
+            <th class="table__head table__cell" scope="col">Цена</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th class="table__cell" scope="row">Капучино</th><td class="table__cell">300 мл</td><td class="table__cell">250 руб.</td></tr>
+          <tr><th class="table__cell" scope="row">Латте</th><td class="table__cell">400 мл</td><td class="table__cell">300 руб.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section" aria-labelledby="popular-title">
+      <h2 id="popular-title">Популярные напитки</h2>
+      <picture class="photo">
+        <img class="photo__image" src="img/hero.svg" width="800" height="600" alt="Чашка кофе на деревянном столе" loading="lazy" decoding="async">
+      </picture>
+      <p>Особой популярностью пользуются следующие позиции из нашего меню:</p>
+      <ul>
+        <li>Кофе
+          <ul>
+            <li>Классический капучино</li>
+            <li>Латте с миндальным молоком</li>
+          </ul>
+        </li>
+        <li>Зелёный чай с жасмином</li>
+        <li>Свежие круассаны</li>
+      </ul>
+    </section>
+
+    <section class="band" aria-labelledby="faq-title">
+      <div class="faq">
+        <h2 class="faq__title" id="faq-title">Частые вопросы</h2>
+        <details class="faq__item" name="faq" open>
+          <summary class="faq__summary">Как забронировать столик?</summary>
+          <p>Вы можете забронировать столик по телефону или через нашего администратора.</p>
+        </details>
+        <details class="faq__item" name="faq">
+          <summary class="faq__summary">Есть ли у вас бесплатный Wi-Fi?</summary>
+          <p>Да, для наших гостей доступен бесплатный высокоскоростной Wi-Fi.</p>
+        </details>
+        <details class="faq__item" name="faq">
+          <summary class="faq__summary">Есть ли вегетарианские блюда?</summary>
+          <p>Конечно, в нашем меню есть несколько вариантов вегетарианских десертов и напитков на растительном молоке.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer layout__footer">
+    <p><a class="site-footer__link" href="mailto:capybara@example.ru">capybara@example.ru</a></p>
+    <p>© 2026 Кофейня «Капибара»</p>
+  </footer>
+  <a class="to-top" href="#top">Наверх</a>
+</body>
+</html>
